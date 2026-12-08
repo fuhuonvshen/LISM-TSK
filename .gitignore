@@ -1,0 +1,6 @@
+﻿*.pkl
+*.csv
+*.arff
+data/
+__pycache__/
+
